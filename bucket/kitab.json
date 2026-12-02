@@ -1,5 +1,5 @@
 {
-    "version": "1.10.1",
+    "version": "1.10.2",
     "description": "A fast, native reader for PDF, ebooks, comics and Markdown. Rust and GPUI, pages by MuPDF.",
     "homepage": "https://kitab.t21.dev",
     "license": "AGPL-3.0-or-later",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/t21dev/kitab/releases/download/v1.10.1/Kitab_1.10.1_x64_portable.zip",
-            "hash": "a88794f8ea772ae010d0bad8f56b8a1e6b369abca0ef8c37a2b891b65f3992db"
+            "url": "https://github.com/t21dev/kitab/releases/download/v1.10.2/Kitab_1.10.2_x64_portable.zip",
+            "hash": "bda24421223eaa8324d0d9e6d5f0dcddec0ced62682d212d386218ffb2aada1c"
         }
     },
     "extract_dir": "Kitab",
